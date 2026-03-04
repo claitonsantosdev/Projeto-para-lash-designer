@@ -1,0 +1,73 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+.container {
+  background-image: url(./assets/img-backgroud.jpeg);
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  height: 100vh;
+}
+
+.principal {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+  font-size: 25px;
+  font-weight: 400;
+}
+
+.logo-instagram {
+  width: 30px;
+  height: 30px;
+  margin-right: 8px;
+  cursor: pointer;
+  font-weight: 100;
+}
+
+.logo-whatsapp {
+  width: 30px;
+  height: 30px;
+  margin-right: 8px;
+}
+
+.img-logo {
+  border-radius: 50%;
+  width: 200px;
+  opacity: 0.7;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 60px;
+}
+
+main a {
+  display: flex;
+  align-items: center;
+
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+
+  border: 1px solid white;
+  padding: 10px 20px;
+  border-radius: 60px;
+  font-weight: 300;
+  width: 280px;
+  height: 60px;
+  /*transition: background-color 0.3s ease, transform 0.3s ease;*/
+  transition: all 0.3s ease;
+}
+
+main a:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(255, 255, 255, 0.3);
+}
