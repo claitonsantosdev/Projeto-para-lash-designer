@@ -1,0 +1,153 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+.container {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  padding-bottom: 40px;
+}
+
+.container::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)),
+    url("../../assets/img-backgroud.jpeg") center/cover no-repeat;
+  filter: blur(2px);
+  transform: scale(1.06);
+  z-index: 0;
+}
+
+.container > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 12px 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(6px);
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.navbar-logo {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  opacity: 0.85;
+}
+
+/* Botão Voltar */
+.btn-voltar {
+  display: block;
+  text-align: center;
+  margin: 16px auto 0;
+  width: fit-content;
+  text-decoration: none;
+  color: white;
+  font-size: 14px;
+  font-weight: 300;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  padding: 6px 24px;
+  border-radius: 60px;
+  transition: all 0.3s ease;
+}
+
+.btn-voltar:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 18px rgba(255, 255, 255, 0.2);
+}
+
+/* Main / Catálogo */
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 30px;
+  padding: 0 16px;
+}
+
+.titulo-secao {
+  color: white;
+  font-size: 22px;
+  font-weight: 500;
+  margin: 30px 0 16px;
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+
+.titulo-secao:first-child {
+  margin-top: 0;
+}
+
+/* Cards de serviço (estilo dos botões da index) */
+.card-servico {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 60px;
+  padding: 8px 20px 8px 8px;
+  width: 320px;
+  margin-bottom: 14px;
+  color: white;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(4px);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.card-servico:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 25px rgba(255, 255, 255, 0.15);
+}
+
+.card-servico img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.card-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.card-info h2 {
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.card-info .preco {
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 2px;
+}
+
+.card-info .manutencao {
+  font-size: 12px;
+  font-weight: 300;
+  opacity: 0.75;
+}
